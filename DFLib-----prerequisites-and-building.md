@@ -36,6 +36,9 @@ It is not absolutely necessary to install DFLib unless you want to.  You can lea
 If DFLib's source code resides in your "~/src/DFLib" directory, the entire process would look like this on Linux:
 
 `mkdir ~/DFLib_Build
+
  ~/src/DFLib/configure
+
  make
+
  sudo make install`
