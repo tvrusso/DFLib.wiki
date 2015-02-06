@@ -37,7 +37,35 @@ If DFLib's source code resides in your "~/src/DFLib" directory, the entire proce
 
 ```
 mkdir ~/DFLib_Build
+cd ~/DFLib_Build
 ~/src/DFLib/configure
+make
+sudo make install
+```
+
+### System-specific hints
+#### Linux
+There are no real gotchas to installing on Linux.  Most Linux package managers install libraries into /usr/lib and headers into /usr/include, so configure will just find them.  You will have to make sure to install the "development" package for proj.4, which contains the static library and headers you need to build DFLib and its demo programs.
+
+#### Mac OS X
+Building DFLib on OS X generally requires that you also install some sort of package management system.  The author recommends [Homebrew](http://brew.sh), and has tested this process using that package manager.  
+
+First, install XCode.  This is done on OS X Mavericks and later simply by executing `xcode-select --install`.
+
+Install Homebrew according to its web site directions, then issue the following commands in a terminal window to install prerequisites:
+
+```
+brew install proj
+```
+
+#### FreeBSD
+Install the "graphics/proj" port, the "devel/autoconf" port and the "devel/automake" ports.
+
+Since FreeBSD ports install into /usr/local instead of /usr, you'll need to add options to configure in order ,to allow it to find the libraries and headers.
+```
+mkdir ~/DFLib_Build
+cd ~/DFLib_Build
+~/src/DFLib/configure CPPFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib"
 make
 sudo make install
 ```
