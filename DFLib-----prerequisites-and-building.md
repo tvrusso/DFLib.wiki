@@ -69,3 +69,10 @@ cd ~/DFLib_Build
 make
 sudo make install
 ```
+
+#### Windows
+The author hates Windows and regrets ever having mentioned it.  But DFLib can be built here.  For the moment, I recommend just using [Cygwin](http://cygwin.org/), and pretending you're on Linux.
+
+However, I _have_ also built DFLib (and even the companion GUI, qDF) on Windows using Microsoft Visual Studio Express.  Doing so requires building proj.4 from source, and using CMake instead of autoconf.  There are some hints about how to do it in the "INSTALL_CMake" file included with the source code.  If you are comfortable enough with Visual Studio and CMake to be willing to try this, those hints are probably enough to get you going.  
+
+If you're uncomfortable with building C++ codes on Windows and just want to download and use DFLib/qDF without having to compile it yourself, you're out of luck.
