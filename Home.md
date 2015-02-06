@@ -7,3 +7,5 @@ The wiki is not populated yet, as the code was only just uploaded to GitHub, aft
 The intent for the wiki will be to add build examples for various platforms.
 
 DFLib and its companion, qDF, have been built on Linux, FreeBSD, Mac OS X, and even Windows.
+
+Learning about DFLib may best be accomplished by exploring its [Doxygen documentation](http://tvrusso.github.io/DFLib), which includes a description of what the library does, the code structure (which includes extensive documentation of the methods used), a bibliography of papers on the subject of bearings-only target localization, and a "Randomly Anticipated Questions" list.  These additional pages are found under the "Related Pages" tab.
