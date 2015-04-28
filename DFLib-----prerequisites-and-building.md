@@ -9,7 +9,7 @@ The process of building DFLib involves a few steps:
 DFLib depends on only a few basic tools and packages:
 
 1. A modern C++ compiler, such as GCC or Clang
-1. Autoconf and automake for the standard build.  DFLib comes with files so that CMake can be used instead, but this is a recent, experimental feature.
+1. Autoconf, automake, and libtool for the standard build.  DFLib comes with files so that CMake can be used instead, but this is a recent, experimental feature.
 1. The cartographic projection library, [proj.4](http://trac.osgeo.org/proj/).
 
 These packages should be available on any package management system for Unix-like operating systems, or Windows using Cygwin.  It is possible to build DFLib on Windows without the Cygwin environment, but we won't document that here (yet). 
